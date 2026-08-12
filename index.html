@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Book Publications - Handwriting Jobs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            background: #ffffff;
+            max-width: 500px;
+            width: 100%;
+            padding: 30px 20px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .badge {
+            background: #ff4b72;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 6px 16px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 10px rgba(255, 75, 114, 0.3);
+        }
+        .company-name {
+            font-size: 15px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        h1 {
+            font-size: 26px;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 20px;
+        }
+        .salary-box {
+            background: #e8f5e9;
+            border: 2px dashed #4caf50;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .salary-title {
+            font-size: 14px;
+            color: #2e7d32;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .salary-amount {
+            font-size: 24px;
+            color: #1b5e20;
+            font-weight: bold;
+        }
+        .features-list {
+            text-align: left;
+            margin: 20px 0;
+            padding-left: 10px;
+        }
+        .features-list li {
+            list-style: none;
+            font-size: 15px;
+            margin-bottom: 12px;
+            color: #444;
+            display: flex;
+            align-items: center;
+        }
+        .timer-box {
+            background: #fff8e1;
+            border: 1px solid #ffe0b2;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 20px 0;
+            font-size: 14px;
+            color: #d84315;
+            font-weight: 500;
+        }
+        #countdown {
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .cta-btn {
+            display: block;
+            width: 100%;
+            background: linear-gradient(135deg, #0088cc 0%, #005f99 100%);
+            color: white;
+            text-decoration: none;
+            padding: 16px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 136, 204, 0.4);
+            transition: all 0.3s ease;
+            animation: pulse 1.5s infinite;
+        }
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px rgba(0, 136, 204, 0.6);
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1.01); }
+        }
+        .footer-text {
+            font-size: 12px;
+            color: #888;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Company & Badge -->
+        <div class="company-name">Global Book Publications</div>
+        <div class="badge">ONLY FOR GIRLS 👩‍🎓👩‍💼</div>
+
+        <!-- Main Headings -->
+        <h1>Handwriting Jobs</h1>
+        <p class="subtitle">Ghar Baithe Likhne Ka Kaam Karein</p>
+
+        <!-- Salary Section -->
+        <div class="salary-box">
+            <div class="salary-title">Monthly Salary Potential</div>
+            <div class="salary-amount">₹15,000 – ₹50,000</div>
+        </div>
+
+        <!-- Features / Benefits -->
+        <ul class="features-list">
+            <li>✍️ &nbsp; Sirf achhi handwriting ki zaroorat hai.</li>
+            <li>🏠 &nbsp; 100% Work From Home (Ghar Baithe Kaam).</li>
+            <li>⏰ &nbsp; Flexible Timings – Apne time par kaam karein.</li>
+            <li>✅ &nbsp; Koi fees nahi chahiye - APPLY TODAY 🚀</li>
+        </ul>
+
+        <!-- Countdown Timer Box -->
+        <div class="timer-box">
+            Kripya intezaar karein... <span id="countdown">15</span> seconds mein session secure ho raha hai.
+        </div>
+
+        <!-- Telegram Join Button with Pop/Pulse Animation -->
+        <a href="https://t.me/+iH1519R_s3sxMjk1" target="_blank" class="cta-btn" id="telegramBtn">
+            JOIN TELEGRAM CHANNEL 🚀
+        </a>
+
+        <div class="footer-text">
+            © Global Book Publications. All Rights Reserved.
+        </div>
+    </div>
+
+    <!-- JavaScript for 15 Seconds Countdown -->
+    <script>
+        let timeLeft = 15;
+        const countdownElement = document.getElementById("countdown");
+
+        const timer = setInterval(function() {
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                countdownElement.innerHTML = "Abhi Join Karein!";
+            } else {
+                countdownElement.innerHTML = timeLeft;
+                timeLeft -= 1;
+            }
+        }, 1000);
+    </script>
+
+</body>
+</html>
+
